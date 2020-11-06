@@ -1,0 +1,1 @@
+This application is designed to help students get access to news, events and results about their school ihec
